@@ -1,1 +1,1 @@
-Welcome to the WildCaves wiki!
+![](https://github.com/DevDyna/ContentArchive/blob/main/Wild%20Caves/main_image.png?raw=true)
